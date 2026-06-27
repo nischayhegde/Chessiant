@@ -1,0 +1,300 @@
+{
+  "model": "gpt-image-1.5",
+  "quality": "high",
+  "size": "1024x1024",
+  "generated": 55,
+  "skipped": 3,
+  "errors": [],
+  "results": [
+    {
+      "label": "nova-idle",
+      "status": "skip",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-idle.png"
+    },
+    {
+      "label": "nova-happy",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-happy.png"
+    },
+    {
+      "label": "nova-wave",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-wave.png"
+    },
+    {
+      "label": "gloop",
+      "status": "skip",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\gloop.png"
+    },
+    {
+      "label": "nova-oops",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-oops.png"
+    },
+    {
+      "label": "nova-cheer",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-cheer.png"
+    },
+    {
+      "label": "nova-point",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-point.png"
+    },
+    {
+      "label": "nova-think",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-think.png"
+    },
+    {
+      "label": "nova-sleepy",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\nova\\nova-sleepy.png"
+    },
+    {
+      "label": "snotch",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\snotch.png"
+    },
+    {
+      "label": "drooli",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\drooli.png"
+    },
+    {
+      "label": "pipsqueek",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\pipsqueek.png"
+    },
+    {
+      "label": "fuzzball-fenn",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\fuzzball-fenn.png"
+    },
+    {
+      "label": "wobblo",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\wobblo.png"
+    },
+    {
+      "label": "gurgle",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\gurgle.png"
+    },
+    {
+      "label": "munchie",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\munchie.png"
+    },
+    {
+      "label": "blorptie",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\blorptie.png"
+    },
+    {
+      "label": "zib",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\zib.png"
+    },
+    {
+      "label": "skritch",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\skritch.png"
+    },
+    {
+      "label": "niblet",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\niblet.png"
+    },
+    {
+      "label": "yip",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\yip.png"
+    },
+    {
+      "label": "cinderbit",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\cinderbit.png"
+    },
+    {
+      "label": "razzle",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\razzle.png"
+    },
+    {
+      "label": "tark",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\tark.png"
+    },
+    {
+      "label": "mookie",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\mookie.png"
+    },
+    {
+      "label": "twitch",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\twitch.png"
+    },
+    {
+      "label": "kraxx",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\kraxx.png"
+    },
+    {
+      "label": "boltina",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\boltina.png"
+    },
+    {
+      "label": "sprocket",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\sprocket.png"
+    },
+    {
+      "label": "coggle",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\coggle.png"
+    },
+    {
+      "label": "vance",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\vance.png"
+    },
+    {
+      "label": "rusty-rik",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\rusty-rik.png"
+    },
+    {
+      "label": "glitcha",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\glitcha.png"
+    },
+    {
+      "label": "vexa",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\vexa.png"
+    },
+    {
+      "label": "magneto-moe",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\magneto-moe.png"
+    },
+    {
+      "label": "dr-fizzwick",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\dr-fizzwick.png"
+    },
+    {
+      "label": "mesmra",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\mesmra.png"
+    },
+    {
+      "label": "cortex",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\cortex.png"
+    },
+    {
+      "label": "nyx-the-seer",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\nyx-the-seer.png"
+    },
+    {
+      "label": "lull",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\lull.png"
+    },
+    {
+      "label": "whisper",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\whisper.png"
+    },
+    {
+      "label": "echo",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\echo.png"
+    },
+    {
+      "label": "psyklops",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\psyklops.png"
+    },
+    {
+      "label": "mindspike",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\mindspike.png"
+    },
+    {
+      "label": "mordak",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\mordak.png"
+    },
+    {
+      "label": "general-krall",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\general-krall.png"
+    },
+    {
+      "label": "ironhide-vos",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\ironhide-vos.png"
+    },
+    {
+      "label": "xarr-voth",
+      "status": "skip",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\xarr-voth.png"
+    },
+    {
+      "label": "saber-queen-vael",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\saber-queen-vael.png"
+    },
+    {
+      "label": "talon-marshal",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\talon-marshal.png"
+    },
+    {
+      "label": "cinder-general-mox",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\cinder-general-mox.png"
+    },
+    {
+      "label": "brutus-gor",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\brutus-gor.png"
+    },
+    {
+      "label": "warbringer-zeth",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\warbringer-zeth.png"
+    },
+    {
+      "label": "empress-nullaris",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\empress-nullaris.png"
+    },
+    {
+      "label": "devourer-qthol",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\devourer-qthol.png"
+    },
+    {
+      "label": "astaroth-prime",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\astaroth-prime.png"
+    },
+    {
+      "label": "khaos-star-eater",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\khaos-star-eater.png"
+    },
+    {
+      "label": "the-singularity",
+      "status": "ok",
+      "info": "C:\\AlphaAI\\wk1to3\\Chessiant\\assets\\characters\\villains\\the-singularity.png"
+    }
+  ]
+}
